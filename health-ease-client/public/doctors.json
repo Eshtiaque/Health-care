@@ -1,0 +1,51 @@
+[
+  {
+    "id": 1,
+    "name": "Dr. Alim Rahman",
+    "specialty": "Cardiologist",
+    "hospital": "HealthEase Clinic, Dhanmondi",
+    "image": "https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+  },
+  {
+    "id": 2,
+    "name": "Dr. Selina Hayat",
+    "specialty": "Medicine",
+    "hospital": "Central Hospital, Green Road",
+    "image": "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+  },
+  {
+    "id": 3,
+    "name": "Dr. Baren Mondol",
+    "specialty": "Neurologist",
+    "hospital": "Neuro Science Hospital, Agargaon",
+    "image": "https://images.unsplash.com/photo-1622253692010-33352da3fbc7?q=80&w=1964&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+  },
+  {
+    "id": 4,
+    "name": "Dr. Asif Iqbal",
+    "specialty": "Pediatrician",
+    "hospital": "HealthEase Clinic, Dhanmondi",
+    "image": "https://images.unsplash.com/photo-1625498542638-85009b35f6d5?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+  },
+  {
+    "id": 5,
+    "name": "Dr. Farzana Ahmed",
+    "specialty": "Gynecologist",
+    "hospital": "Square Hospital, Panthapath",
+    "image": "https://images.unsplash.com/photo-1537368910025-700350fe46c7?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+  },
+  {
+    "id": 6,
+    "name": "Dr. Karim Chowdhury",
+    "specialty": "Medicine",
+    "hospital": "Central Hospital, Green Road",
+    "image": "https://images.unsplash.com/photo-1618498082410-b4aa2319df90?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+  },
+  {
+    "id": 7,
+    "name": "Dr. Meher Afroz",
+    "specialty": "Cardiologist",
+    "hospital": "Square Hospital, Panthapath",
+    "image": "https://images.unsplash.com/photo-1618498082410-b4aa2319df90?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+  }
+]
