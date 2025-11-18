@@ -10,6 +10,7 @@ function Navbar() {
     { title: 'Home', path: '/' },
     { title: 'About', path: '/about' }, 
     { title: 'Dashboard', path: '/dashboard' }, 
+    { title: 'guest', path: '/guest' },
   ];
 
   return (

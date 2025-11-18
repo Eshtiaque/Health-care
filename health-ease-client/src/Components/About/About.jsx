@@ -115,7 +115,7 @@ const AboutPage = () => {
             <TeamMemberCard 
               name="Tasnia" 
               title="Developer"
-              imageUrl="./assets/sajid.jpeg"
+              imageUrl="./assets/tasniaaaaaa.jpeg"
               linkedin="https://www.linkedin.com/in/tasnia-washim-111831336/"
               github="https://github.com/tasniawashim"
             />

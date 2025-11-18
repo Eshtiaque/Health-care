@@ -12,6 +12,7 @@ import DoctorProfilePage from "../DoctorProfilePage/DoctorProfilePage";
 import LiveQueuePage from "../LiveQueuePage/LiveQueuePage";
 import MedicalRecordsPage from "../MedicalRecordsPage/MedicalRecordsPage";
 import AdminDashboard from "../AdminDashboard/AdminDashboard";
+import Guest from "../Guest/Guest";
 
 
 export const router = createBrowserRouter([
@@ -52,6 +53,10 @@ export const router = createBrowserRouter([
         {
           path:"/admin/dashboard",
            element:<AdminDashboard/>
+        },
+        {
+          path:'/guest',
+          element:<Guest/>
         }
         
     ]

@@ -46,6 +46,49 @@ async function run() {
 
 
 
+const guestBookingsCollection = db.collection("guestBookings");
+
+//                   GUEST BOOKING CRUD APIs
+
+app.post('/guest-bookings', async (req, res) => {
+    const booking = req.body;
+    const result = await guestBookingsCollection.insertOne({ 
+        ...booking, 
+        checkInTime: new Date() 
+    });
+    res.status(201).send(result);
+});
+
+app.get('/guest-bookings', async (req, res) => {
+    const result = await guestBookingsCollection.find().sort({ checkInTime: -1 }).toArray();
+    res.send(result);
+});
+
+app.patch('/guest-bookings/:id', async (req, res) => {
+    const id = req.params.id;
+    const updateData = req.body;
+    if (!ObjectId.isValid(id)) {
+        return res.status(400).send({ message: 'Invalid ID' });
+    }
+    const filter = { _id: new ObjectId(id) };
+    const updateDoc = { $set: updateData };
+    
+    const result = await guestBookingsCollection.updateOne(filter, updateDoc);
+    res.send(result);
+});
+
+app.delete('/guest-bookings/:id', async (req, res) => {
+    const id = req.params.id;
+    if (!ObjectId.isValid(id)) {
+        return res.status(400).send({ message: 'Invalid ID' });
+    }
+    const query = { _id: new ObjectId(id) };
+    const result = await guestBookingsCollection.deleteOne(query);
+    res.send(result);
+});
+
+
+
 app.get('/doctors', async (req, res) => {
     const result = await doctorsCollection.find().toArray();
     res.send(result);
