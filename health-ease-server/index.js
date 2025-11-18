@@ -28,6 +28,8 @@ async function run() {
     console.log("Database Connected Successfully ✅");
 
     const userCollection = client.db("health-ease").collection("users");
+    const doctorsCollection = client.db("health-ease").collection("doctors");
+
   
     
     app.get('/api/userss', async (req, res) => {
@@ -40,16 +42,28 @@ async function run() {
       }
     });
 
-    // POST a new user
-    app.post('/api/users', async (req, res) => {
-      try {
-        const newUser = req.body;
-        const result = await userCollection.insertOne(newUser);
-        res.send(result);
-      } catch (error) {
-        res.status(500).send({ message: "Failed to add user", error });
-      }
-    });
+//DOCTOR GET APIs
+
+
+
+app.get('/doctors', async (req, res) => {
+    const result = await doctorsCollection.find().toArray();
+    res.send(result);
+});
+
+
+app.get('/doctors/:id', async (req, res) => {
+    const id = req.params.id;
+    const query = { id: parseInt(id) }; 
+    
+    const result = await doctorsCollection.findOne(query);
+
+    if (!result) {
+        return res.status(404).send({ message: "Doctor not found with this ID." });
+    }
+    res.send(result);
+});
+
 
 
   } catch (error) {
