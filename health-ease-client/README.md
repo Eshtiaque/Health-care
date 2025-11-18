@@ -1,1 +1,1 @@
-// Force Vercel to read new settings
+— Files verified and pushed again for Vercel deployment —
