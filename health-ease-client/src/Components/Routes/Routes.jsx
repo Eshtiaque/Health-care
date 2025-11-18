@@ -51,7 +51,7 @@ export const router = createBrowserRouter([
         },
         {
           path:"/admin/dashboard",
-           element:<AdminDashboard />
+           element:<AdminDashboard/>
         }
         
     ]
