@@ -6,7 +6,7 @@
       "use": "@vercel/static-build",
       "config": {
         "workDirectory": "health-ease-client",
-        "outputDirectory": "build"
+        "outputDirectory": "dist" 
       }
     },
     {
@@ -21,7 +21,7 @@
     },
     {
       "src": "/(.*)",
-      "dest": "health-ease-client/build/index.html"
+      "dest": "health-ease-client/dist/index.html"
     }
   ]
 }
