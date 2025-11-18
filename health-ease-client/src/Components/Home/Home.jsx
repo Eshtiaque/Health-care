@@ -3,7 +3,7 @@ import Problem from './Problem/Problem';
 import Solution from './Solution/Solution';
 import Action from './Action/Action';
 import HumanCost from './HumanCost/HumanCost';
-import OurVision from './Ourvision/Ourvision';
+import OurVision from './OurVision/OurVision';
 import Impact from './Impact/Impact';
 
 const Home = () => {
