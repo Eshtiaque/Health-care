@@ -27,7 +27,7 @@ async function run() {
 
     const userCollection = client.db("health-ease").collection("users");
   
-    app.get('/users', async (req, res) => {
+    app.get('/userss', async (req, res) => {
       try {
         const users = await userCollection.find({}).toArray();
         res.send(users);

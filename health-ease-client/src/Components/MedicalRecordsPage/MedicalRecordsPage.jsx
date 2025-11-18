@@ -7,6 +7,8 @@ const MedicalRecordsPage = () => {
             <p>again</p>
             <div>
                 <p>Whats the problem</p>
+                                <p>Whats the problem</p>
+
             </div>
         </div>
     );
