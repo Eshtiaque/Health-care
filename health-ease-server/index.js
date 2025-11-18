@@ -27,7 +27,7 @@ async function run() {
 
     const userCollection = client.db("health-ease").collection("users");
   
-    app.get('/api/users', async (req, res) => {
+    app.get('/users', async (req, res) => {
       try {
         const users = await userCollection.find({}).toArray();
         res.send(users);
@@ -36,7 +36,7 @@ async function run() {
       }
     });
 
-    app.post('/api/users', async (req, res) => {
+    app.post('/users', async (req, res) => {
       try {
         const newUser = req.body;
         const result = await userCollection.insertOne(newUser);
