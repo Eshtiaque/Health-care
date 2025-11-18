@@ -46,7 +46,7 @@ const DoctorProfilePage = () => {
   useEffect(() => {
     const fetchDoctorDetails = async () => {
       try {
-        const response = await fetch('/doctors.json');
+        const response = await fetch(`https://health-care-server-eta.vercel.app/doctors/${id}`);
         const data = await response.json();
         const foundDoctor = data.find(doc => doc.id === parseInt(id));
         

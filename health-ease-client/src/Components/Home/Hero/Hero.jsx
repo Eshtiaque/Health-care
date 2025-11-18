@@ -46,6 +46,7 @@ function Hero() {
 
           <div className="mt-10 flex flex-col sm:flex-row gap-6 justify-center"> {/* justify-center add kora hoyeche */}
             <button
+             href="/dashboard"
               onClick={(e) => e.preventDefault()}
               className="px-8 py-3 text-lg font-medium text-white bg-blue-600 rounded-xl border-none
                          transform transition-all duration-200 
@@ -56,6 +57,7 @@ function Hero() {
             </button>
 
             <button
+            href="/login"
               onClick={(e) => e.preventDefault()}
               className="px-8 py-3 text-lg font-medium text-blue-700 bg-white rounded-xl border-none 
                          transform transition-all duration-200 
