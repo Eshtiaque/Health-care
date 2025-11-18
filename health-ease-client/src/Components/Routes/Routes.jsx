@@ -8,6 +8,10 @@ import SignUp from "../SignUp/SignUp";
 import SignIn from "../SignIn/SignIn";
 import Dashboard from "../Dashboard/Dashboard";
 import DoctorsPage from "../DoctorsPage/DoctorsPage";
+import DoctorProfilePage from "../DoctorProfilePage/DoctorProfilePage";
+import LiveQueuePage from "../LiveQueuePage/LiveQueuePage";
+import MedicalRecordsPage from "../MedicalRecordsPage/MedicalRecordsPage";
+import AdminDashboard from "../AdminDashboard/AdminDashboard";
 
 
 export const router = createBrowserRouter([
@@ -32,6 +36,22 @@ export const router = createBrowserRouter([
         {
           path:'/doctors',
           element:<DoctorsPage/>
+        },
+        {
+          path:"/doctors/:id",
+           element:<DoctorProfilePage />
+        },
+        {
+          path:"/queue/:queueId",
+          element:<LiveQueuePage />
+        },
+        {
+          path:'/records',
+          element:<MedicalRecordsPage/>
+        },
+        {
+          path:"/admin/dashboard",
+           element:<AdminDashboard />
         }
         
     ]

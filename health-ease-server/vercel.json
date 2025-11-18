@@ -2,26 +2,26 @@
   "version": 2,
   "builds": [
     {
-      "src": "client/package.json",
+      "src": "health-ease-client/package.json",
       "use": "@vercel/static-build",
       "config": {
-        "workDirectory": "client",
+        "workDirectory": "health-ease-client",
         "outputDirectory": "build"
       }
     },
     {
-      "src": "dist/index.js",
+      "src": "health-ease-server/index.js",
       "use": "@vercel/node"
     }
   ],
   "rewrites": [
     {
       "src": "/api/(.*)",
-      "dest": "dist/index.js"
+      "dest": "health-ease-server/index.js"
     },
     {
       "src": "/(.*)",
-      "dest": "client/build/index.html"
+      "dest": "health-ease-client/build/index.html"
     }
   ]
 }

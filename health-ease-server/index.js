@@ -10,7 +10,7 @@ app.use(cors());
 app.use(express.json());
 
 
-const uri = `mongodb+srv://${process.env.DB_NAME}:${process.env.DB_PASS}@cluster0.eeu0ppt.mongodb.net/?retryWrites=true&w=majority`;
+const uri = `mongodb+srv://${process.env.DB_USER}:${process.env.DB_PASS}@cluster0.eeu0ppt.mongodb.net/?retryWrites=true&w=majority`;
 
 // Create a MongoClient with a MongoClientOptions object to set the Stable API version
 const client = new MongoClient(uri, {
@@ -33,11 +33,11 @@ const dbConnect = async () => {
 dbConnect()
 
 //database collection
-const collageCollection = client.db("CollageDB").collection("Collage");
+const userCollection = client.db("health-ease").collection("users");
 
 
 app.get('/', (req, res) => {
-    res.send('Lets admit in the collage')
+    res.send('Lets admit in the Hospital')
   })
 
 
