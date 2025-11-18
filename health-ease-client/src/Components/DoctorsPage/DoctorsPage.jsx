@@ -2,7 +2,6 @@ import React, { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import { FaSearch, FaFilter, FaHeartbeat, FaMapMarkerAlt, FaStethoscope } from 'react-icons/fa';
 
-// একটি কার্ড কম্পোনেন্ট (প্রতিটি ডাক্তারের জন্য)
 const DoctorCard = ({ doctor }) => (
   <div className="bg-white rounded-xl shadow-lg overflow-hidden transition-all duration-300 hover:shadow-2xl transform hover:-translate-y-1">
     <div className="h-48 overflow-hidden">
@@ -29,7 +28,6 @@ const DoctorCard = ({ doctor }) => (
   </div>
 );
 
-// প্রধান পেজ কম্পোনেন্ট
 const DoctorsPage = () => {
   const [doctors, setDoctors] = useState([]);
   const [filteredDoctors, setFilteredDoctors] = useState([]);
@@ -39,7 +37,6 @@ const DoctorsPage = () => {
   const [selectedSpecialty, setSelectedSpecialty] = useState('');
   const [isLoading, setIsLoading] = useState(true);
 
-  // 1. doctors.json থেকে ডেটা ফেচ
   useEffect(() => {
     const fetchDoctors = async () => {
       try {
@@ -48,7 +45,6 @@ const DoctorsPage = () => {
         setDoctors(data);
         setFilteredDoctors(data);
         
-        // সব ইউনিক স্পেশালিটি বের করা
         const uniqueSpecialties = [...new Set(data.map(doc => doc.specialty))];
         setSpecialties(uniqueSpecialties);
         
@@ -61,11 +57,10 @@ const DoctorsPage = () => {
     fetchDoctors();
   }, []);
 
-  // 2. সার্চ এবং ফিল্টার লজিক
   useEffect(() => {
     let result = doctors;
 
-    // সার্চ টার্ম দিয়ে ফিল্টার
+    
     if (searchTerm) {
       result = result.filter(doc => 
         doc.name.toLowerCase().includes(searchTerm.toLowerCase()) ||
@@ -73,7 +68,6 @@ const DoctorsPage = () => {
       );
     }
 
-    // স্পেশালিটি দিয়ে ফিল্টার
     if (selectedSpecialty) {
       result = result.filter(doc => doc.specialty === selectedSpecialty);
     }
@@ -82,7 +76,6 @@ const DoctorsPage = () => {
   }, [searchTerm, selectedSpecialty, doctors]);
 
 
-  // লোডিং UI
   if (isLoading) {
     return (
       <div className="min-h-screen bg-gray-100 flex items-center justify-center">
@@ -94,7 +87,7 @@ const DoctorsPage = () => {
     );
   }
 
-  // প্রধান UI
+ 
   return (
     <div className="min-h-screen bg-gray-100 p-4 md:p-8">
       <div className="max-w-7xl mx-auto">
