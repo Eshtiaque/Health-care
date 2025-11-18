@@ -4,7 +4,7 @@ import Solution from './Solution/Solution';
 import Action from './Action/Action';
 import HumanCost from './HumanCost/HumanCost';
 import Impact from './Impact/Impact';
-import Ourvision from './Ourvision/Ourvision';
+import Ourvision from './Vision/Vision';
 
 const Home = () => {
     return (
@@ -13,6 +13,7 @@ const Home = () => {
             <Problem/>
             <HumanCost/>
             <Solution/>
+
             <Ourvision/>
             <Impact/>
             <Action/>
