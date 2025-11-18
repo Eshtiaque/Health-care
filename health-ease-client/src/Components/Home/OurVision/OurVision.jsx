@@ -1,4 +1,3 @@
-import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 
 const IconReducedWaitTime = () => (
@@ -71,7 +70,7 @@ const itemVariants = {
 // --- End of Variants ---
 
 
-function OurVision() {
+function Ourvision() {
   return (
     <section className="py-24 bg-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -124,4 +123,4 @@ function OurVision() {
   );
 }
 
-export default OurVision;
+export default Ourvision;
