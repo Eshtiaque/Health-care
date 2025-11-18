@@ -29,6 +29,7 @@ async function run() {
 
     const userCollection = client.db("health-ease").collection("users");
     const doctorsCollection = client.db("health-ease").collection("doctors");
+    const guestBookingsCollection = client.db("health-ease").db.collection("guestBookings");
 
   
     
@@ -46,7 +47,6 @@ async function run() {
 
 
 
-const guestBookingsCollection = db.collection("guestBookings");
 
 //                   GUEST BOOKING CRUD APIs
 
