@@ -29,7 +29,7 @@ async function run() {
 
     const userCollection = client.db("health-ease").collection("users");
     const doctorsCollection = client.db("health-ease").collection("doctors");
-    const guestBookingsCollection = client.db("health-ease").db.collection("guestBookings");
+    const guestBookingsCollection = client.db("health-ease").collection("guestBookings");
 
   
     
@@ -48,7 +48,7 @@ async function run() {
 
 
 
-//                   GUEST BOOKING CRUD APIs
+// GUEST BOOKING CRUD APIs
 
 app.post('/guest-bookings', async (req, res) => {
     const booking = req.body;

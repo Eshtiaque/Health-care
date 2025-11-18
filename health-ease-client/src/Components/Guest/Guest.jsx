@@ -20,6 +20,7 @@ const GuestPage = () => {
     const [isLoading, setIsLoading] = useState(false);
     const [isSubmitting, setIsSubmitting] = useState(false);
     const [error, setError] = useState('');
+    console.log(API_BASE_URL);
 
     const fetchGuests = async () => {
         setIsLoading(true);
