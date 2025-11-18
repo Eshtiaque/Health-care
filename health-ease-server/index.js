@@ -38,17 +38,15 @@ async function run() {
         const users = await userCollection.find({}).toArray();
         res.send(users);
       } catch (error) {
-        // If this throws, it means the client side logic is failing, not the server startup
         res.status(500).send({ message: "Failed to fetch users", error });
       }
     });
 
-//DOCTOR GET APIs
 
 
 
 
-// GUEST BOOKING CRUD APIs
+
 
 app.post('/guest-bookings', async (req, res) => {
     const booking = req.body;
