@@ -9,6 +9,7 @@ const app = express();
 app.use(cors());
 app.use(express.json());
 
+// MongoDB URI: Environment variables must be set in Vercel
 const uri = `mongodb+srv://${process.env.DB_USER}:${process.env.DB_PASS}@cluster0.eeu0ppt.mongodb.net/?retryWrites=true&w=majority`;
 
 // Create a MongoClient
@@ -29,13 +30,35 @@ async function run() {
     const userCollection = client.db("health-ease").collection("users");
   
     
+    app.get('/api/userss', async (req, res) => {
+      try {
+        const users = await userCollection.find({}).toArray();
+        res.send(users);
+      } catch (error) {
+        // If this throws, it means the client side logic is failing, not the server startup
+        res.status(500).send({ message: "Failed to fetch users", error });
+      }
+    });
+
+    // POST a new user
+    app.post('/api/users', async (req, res) => {
+      try {
+        const newUser = req.body;
+        const result = await userCollection.insertOne(newUser);
+        res.send(result);
+      } catch (error) {
+        res.status(500).send({ message: "Failed to add user", error });
+      }
+    });
 
 
   } catch (error) {
+    // This logs if the initial MongoDB connection fails
     console.error("Failed to connect to database:", error);
   }
 }
 
+// Execute the function
 run().catch(console.error);
 
 
