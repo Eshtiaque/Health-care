@@ -23,7 +23,7 @@ const client = new MongoClient(uri, {
 async function run() {
   try {
     await client.connect();
-    console.log("Database Connected Successfully✅");
+    console.log("Database Connected Successfully ✅");
 
     const userCollection = client.db("health-ease").collection("users");
   
