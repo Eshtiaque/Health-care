@@ -40,7 +40,7 @@ const DoctorsPage = () => {
   useEffect(() => {
     const fetchDoctors = async () => {
       try {
-        const response = await fetch('https://health-care-server-eta.vercel.app/doctors');
+        const response = await fetch('/doctors.json');
         const data = await response.json();
         setDoctors(data);
         setFilteredDoctors(data);
