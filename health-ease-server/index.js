@@ -28,24 +28,6 @@ async function run() {
 
     const userCollection = client.db("health-ease").collection("users");
   
-    app.get('/userss', async (req, res) => {
-      try {
-        const users = await userCollection.find({}).toArray();
-        res.send(users);
-      } catch (error) {
-        res.status(500).send({ message: "Failed to fetch users", error });
-      }
-    });
-
-    app.post('/users', async (req, res) => {
-      try {
-        const newUser = req.body;
-        const result = await userCollection.insertOne(newUser);
-        res.send(result);
-      } catch (error) {
-        res.status(500).send({ message: "Failed to add user", error });
-      }
-    });
     
 
 
