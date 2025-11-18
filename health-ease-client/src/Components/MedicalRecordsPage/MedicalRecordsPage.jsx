@@ -4,6 +4,7 @@ const MedicalRecordsPage = () => {
     return (
         <div>
             <h1>hi </h1>
+            <p>again</p>
         </div>
     );
 };

@@ -190,7 +190,7 @@ const DoctorProfilePage = () => {
                         transition duration-300 ease-in-out transform hover:scale-105
                         disabled:bg-gray-400 disabled:cursor-not-allowed disabled:transform-none"
             >
-              Confirm & Join Queue
+              Confirm & Join Queue 
             </button>
           </div>
         </div>
